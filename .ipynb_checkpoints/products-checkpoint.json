@@ -1,0 +1,126 @@
+[
+  {
+    "name": "Samsung Galaxy S24 Ultra",
+    "category": "Smartphone",
+    "price": 1299,
+    "description": "The Samsung Galaxy S24 Ultra is the ultimate flagship smartphone designed for power users and creative professionals. It features a massive 6.8-inch Dynamic AMOLED display with a 120Hz adaptive refresh rate, delivering silky smooth visuals whether you are gaming or scrolling through content. The built-in S Pen adds a unique layer of productivity and creativity, making note-taking and sketching effortless. Powered by the Snapdragon 8 Gen 3 chipset, this phone handles the most demanding games and multitasking scenarios with zero lag. The titanium frame makes it exceptionally durable while keeping it premium and lightweight.",
+    "specs": {
+      "Processor": "Snapdragon 8 Gen 3, Octa-core 3.39GHz",
+      "RAM": "12GB LPDDR5X",
+      "Storage": "256GB / 512GB / 1TB UFS 4.0",
+      "Display": "6.8-inch Dynamic AMOLED 2X, 120Hz, 3088x1440, 2600 nits peak brightness",
+      "Main Camera": "200MP wide, f/1.7, OIS, laser autofocus",
+      "Ultra-wide Camera": "12MP, f/2.2, 120-degree field of view",
+      "Telephoto Camera": "10MP, 3x optical zoom plus 50MP 5x optical zoom",
+      "Front Camera": "12MP, f/2.2",
+      "Battery": "5000mAh, 45W wired fast charging, 15W wireless charging",
+      "OS": "Android 14, One UI 6.1",
+      "Gaming": "Vapor chamber cooling, ray tracing support, Game Booster 7",
+      "S Pen": "Built-in S Pen with 2.8ms latency",
+      "Build": "Titanium frame, Gorilla Glass Armor front and back",
+      "5G": "Yes, Sub-6GHz and mmWave",
+      "Water Resistance": "IP68, 1.5m for 30 minutes"
+    },
+    "reviews": [
+      "This phone is an absolute beast for gaming. I play Genshin Impact and BGMI at max settings and there is zero lag or stuttering. The Snapdragon 8 Gen 3 handles everything smoothly and the vapor chamber cooling prevents overheating even after two hours of continuous gaming.",
+      "The camera system is mind-blowing. The 200MP sensor captures incredible detail in every shot. Night mode photography is outstanding, low-light photos look bright and clear without any noise. The 5x telephoto zoom is sharp and the Space Zoom goes up to 100x for distant subjects.",
+      "Battery life is decent but not the best. With heavy gaming and camera use, I get through a full day but just barely. Charging at 45W is reasonably fast, around 60 minutes for a full charge from zero.",
+      "The display is the best I have ever seen on a phone. The 120Hz refresh rate makes everything feel ultra-smooth. Watching HDR content is a treat with deep blacks and vivid colors. Outdoor visibility is excellent even in bright sunlight due to the 2600 nits peak brightness.",
+      "The S Pen is a game changer for productivity. I use it to take handwritten notes in meetings and the 2.8ms latency makes it feel like writing on paper. Drawing and sketching with the S Pen is incredibly precise.",
+      "Overpriced but worth it if you can afford it. The titanium build feels incredibly premium. Samsung DeX mode turns it into a desktop experience. For professionals who need the best of everything, this is the phone to buy."
+    ]
+  },
+  {
+    "name": "iPhone 15 Pro Max",
+    "category": "Smartphone",
+    "price": 1199,
+    "description": "The iPhone 15 Pro Max represents Apple's most ambitious smartphone to date, built with an aerospace-grade titanium frame and powered by the A17 Pro chip manufactured on a 3nm process. The Action Button replaces the traditional mute switch and can be customized for dozens of shortcuts, making the phone uniquely personal. The camera system with a 5x tetraprism telephoto lens is a massive upgrade, producing professional-grade photos and 4K 60fps ProRes video. iOS 17 brings smart features like StandBy mode and NameDrop for seamless interaction. The 6.7-inch Super Retina XDR display with ProMotion ensures everything looks incredible.",
+    "specs": {
+      "Processor": "Apple A17 Pro, 6-core, 3nm process",
+      "RAM": "8GB",
+      "Storage": "256GB / 512GB / 1TB NVMe",
+      "Display": "6.7-inch Super Retina XDR OLED, 120Hz ProMotion, 2796x1290, 2000 nits peak",
+      "Main Camera": "48MP wide, f/1.78, second-generation sensor-shift OIS",
+      "Ultra-wide Camera": "12MP, f/2.2, macro photography",
+      "Telephoto Camera": "12MP, 5x optical zoom, tetraprism periscope design",
+      "Front Camera": "12MP TrueDepth, autofocus",
+      "Battery": "4422mAh, 27W wired, 15W MagSafe wireless",
+      "OS": "iOS 17",
+      "Gaming": "Hardware ray tracing, MetalFX upscaling, console-quality GPU",
+      "Video": "4K ProRes at 60fps, Log video recording, Cinematic mode",
+      "Build": "Titanium frame, textured matte glass back",
+      "Connectivity": "USB-C with USB 3 speeds, Thunderbolt",
+      "Water Resistance": "IP68, 6m for 30 minutes"
+    },
+    "reviews": [
+      "Gaming performance on this phone is in a different league. The A17 Pro GPU with hardware ray tracing runs Resident Evil Village and Death Stranding at console-quality graphics. Games are optimized brilliantly for iOS, with smooth frame rates and no thermal throttling during extended sessions.",
+      "The 5x periscope zoom camera is the reason I upgraded. Portrait shots at 5x look absolutely stunning with beautiful background blur. The computational photography on iPhone is unmatched, every photo comes out looking polished and ready to share without editing.",
+      "Battery life is my only complaint. The 4422mAh battery barely lasts a full day with heavy use including gaming and shooting videos. MagSafe wireless charging is convenient but slow at 15W. I wish Apple had matched competitors on battery capacity.",
+      "The titanium build feels lighter and stronger than steel. The phone is noticeably lighter than my old iPhone 14 Pro Max, which helps during long gaming sessions. The Action Button is surprisingly useful once you customize it to launch the camera instantly.",
+      "ProRes video recording at 4K 60fps is insane for a phone. I shoot short films with this device and the quality rivals dedicated cameras. The cinematic mode with adjustable depth of field after recording is a feature no other phone offers.",
+      "iOS 17 with the A17 Pro chip makes this the smoothest smartphone experience available. Apps open instantly, multitasking is seamless, and the phone will be supported with software updates for at least five years. Premium price but Apple delivers premium value."
+    ]
+  },
+  {
+    "name": "OnePlus 12",
+    "category": "Smartphone",
+    "price": 799,
+    "description": "The OnePlus 12 is a flagship killer that punches well above its price class, delivering top-tier performance at a significantly lower cost than Samsung or Apple flagships. Powered by the Snapdragon 8 Gen 3 processor and paired with up to 16GB of LPDDR5X RAM, this phone handles gaming, multitasking, and heavy workloads with remarkable ease. The Hasselblad-tuned camera system brings professional-grade color science and natural image rendering to mobile photography. The 100W SUPERVOOC charging fills the massive 5400mAh battery in just 28 minutes, which is the fastest charging speed in its class. OxygenOS delivers a clean, bloatware-free Android experience that is smooth and customizable.",
+    "specs": {
+      "Processor": "Snapdragon 8 Gen 3, Octa-core",
+      "RAM": "12GB or 16GB LPDDR5X",
+      "Storage": "256GB or 512GB UFS 4.0",
+      "Display": "6.82-inch LTPO AMOLED, 1-120Hz adaptive, 3168x1440, 4500 nits peak",
+      "Main Camera": "50MP Sony LYT-808, f/1.6, OIS, Hasselblad Natural Colour Calibration",
+      "Ultra-wide Camera": "48MP, f/2.2, 114-degree field of view",
+      "Telephoto Camera": "64MP, 3x optical zoom, periscope lens",
+      "Front Camera": "32MP, f/2.4",
+      "Battery": "5400mAh, 100W SUPERVOOC wired, 50W AIRVOOC wireless",
+      "OS": "Android 14, OxygenOS 14",
+      "Gaming": "Dual-channel cooling system, 4D vibration motor, touch sampling 240Hz",
+      "Charging": "100W wired charges 1-100% in 28 minutes",
+      "Build": "Curved Gorilla Glass Victus 2, aluminum frame",
+      "Audio": "Stereo speakers tuned by Dynaudio",
+      "Water Resistance": "IP65"
+    },
+    "reviews": [
+      "Incredible value for money. I switched from an S23 Ultra and the performance is virtually identical at two-thirds the price. The Snapdragon 8 Gen 3 with 16GB RAM handles every game I throw at it including PUBG Mobile and Call of Duty at maximum settings.",
+      "The 100W charging is a genuine game changer. I plug in for 15 minutes before heading out and get 50 percent battery. Full charge in 28 minutes is faster than any phone I have ever owned. The 5400mAh battery easily lasts a full day and a half with moderate use.",
+      "Hasselblad camera tuning makes photos look natural and film-like. Colors are accurate rather than oversaturated. The Sony sensor captures great detail in daylight. Night photography is improved but still slightly behind iPhone and Samsung in very low light conditions.",
+      "OxygenOS is the best Android skin available. It is fast, clean, and does not have the bloatware that Samsung packs into One UI. The phone boots incredibly quickly and app animations are buttery smooth at 120Hz.",
+      "Gaming experience is fantastic. The 240Hz touch sampling makes controls feel incredibly responsive. The 4D haptic vibration adds immersion to shooting games. Thermals are well managed even during 90-minute gaming sessions with dual-channel cooling.",
+      "The display is gorgeous with that 4500 nit peak brightness. Reading outdoors in direct sunlight is effortless. The LTPO panel smartly drops to 1Hz when viewing static content to save battery, then jumps to 120Hz the moment you start scrolling."
+    ]
+  },
+  {
+    "name": "Google Pixel 8 Pro",
+    "category": "Smartphone",
+    "price": 999,
+    "description": "The Google Pixel 8 Pro is the definitive AI-powered smartphone, using Google Tensor G3 to deliver features that no other Android phone can match. Magic Eraser, Best Take, Photo Unblur, and the new Magic Editor allow anyone to create studio-quality photos without any editing skills. The Temperature Sensor adds a unique health and utility function to the device. Seven years of guaranteed OS and security updates make this the most future-proof Android phone ever made. The camera system is widely considered the best computational photography pipeline in the industry, consistently producing natural, detailed, and accurate images in all lighting conditions.",
+    "specs": {
+      "Processor": "Google Tensor G3, with Titan M2 security chip",
+      "RAM": "12GB LPDDR5",
+      "Storage": "128GB / 256GB / 1TB UFS 3.1",
+      "Display": "6.7-inch LTPO OLED, 1-120Hz, 2992x1344, 2400 nits peak, Super Actua",
+      "Main Camera": "50MP Octa PD wide, f/1.68, OIS, PDAF",
+      "Ultra-wide Camera": "48MP, f/1.95, autofocus, macro",
+      "Telephoto Camera": "48MP, 5x optical zoom, f/2.8",
+      "Front Camera": "10.5MP, autofocus, Face Unblur",
+      "Battery": "5050mAh, 30W wired, 23W wireless",
+      "OS": "Android 14, guaranteed updates until 2030",
+      "AI Features": "Magic Eraser, Best Take, Photo Unblur, Audio Magic Eraser, Live Translate, Call Screen",
+      "Temperature Sensor": "Yes, infrared thermometer built-in",
+      "Gaming": "Decent performance for casual and mid-tier games",
+      "Build": "Polished aluminum frame, matte Corning glass back",
+      "Water Resistance": "IP68"
+    },
+    "reviews": [
+      "The computational photography is in a class of its own. Magic Editor lets me remove unwanted objects, change backgrounds, and reframe shots with AI. Best Take picks the sharpest facial expressions from a burst of photos. I have not touched a photo editing app since getting this phone.",
+      "Camera quality in night mode is absolutely unreal. The Pixel 8 Pro shoots in pitch black conditions and produces clear, well-lit images with natural colors. Portrait mode accuracy is perfect and it rarely cuts out hair or edges incorrectly.",
+      "Seven years of guaranteed updates is the main reason I bought this phone. As someone who keeps phones for a long time, knowing I will get security patches until 2030 is incredibly reassuring. No other Android comes close to this update commitment.",
+      "Gaming performance is okay but not flagship-level. The Tensor G3 chip gets warm during demanding 3D games and frame rates occasionally drop in high-graphics titles like Genshin Impact. If gaming is your priority, this is not the best choice.",
+      "30W charging speed is a letdown compared to OnePlus 100W or Samsung 45W. It takes about 100 minutes to charge fully from dead. The 5050mAh battery lasts well through a full day with moderate use, so you may not need to charge often.",
+      "Call Screen and Live Translate are killer features I use every single day. The phone screens robocalls automatically and transcribes the caller live. Live Translate handles multilingual calls in real time. These AI features make daily communication so much easier."
+    ]
+  }
+]
